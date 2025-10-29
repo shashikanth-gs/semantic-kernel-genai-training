@@ -1,0 +1,22 @@
+# Semantic Kernel - Agent Orchestration Tutorial
+# Python dependencies for all stages
+# Compatible with Python 3.9+
+
+# Core Semantic Kernel (0.9.x for Python 3.9 compatibility)
+# For Python 3.10+, version 1.0+ will be installed automatically
+semantic-kernel>=0.9.0b1
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# HTTP requests (for MCP tool integration)
+requests>=2.31.0
+
+# Flask (for MCP server)
+Flask>=3.0.0
+
+# Additional useful libraries
+aiohttp>=3.9.0
+
+# OpenAI SDK (used by Semantic Kernel)
+openai>=1.0.0
